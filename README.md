@@ -116,6 +116,12 @@ Multi-step workflows that chain operations into a business task.
 - [Gitea Report Issue To Existing Repository](https://apis.io/arazzos/gitea/gitea-report-issue-to-existing-repo-workflow/)
 - [Gitea Sprint Issue Setup](https://apis.io/arazzos/gitea/gitea-sprint-issue-setup-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Gitea Webhooks](https://apis.io/asyncapis/gitea/gitea-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -265,11 +271,12 @@ The permissions the API asks for.
 
 - [Gitea Scopes](https://apis.io/scopes/gitea/gitea-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Gitea Plans Pricing](https://apis.io/plans/gitea/gitea-plans-pricing/)
+- [Gitea Price Estimates](https://apis.io/plans/gitea/gitea-price-estimates/)
 
 #### Rate limits (1)
 
@@ -289,32 +296,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://about.gitea.com/)
 - [Documentation](https://docs.gitea.com/)
+- [Getting started](https://docs.gitea.com/usage/actions/quickstart/)
 - [API reference](https://docs.gitea.com/api/)
 - [Pricing](https://about.gitea.com/pricing/)
 - [Support](https://forum.gitea.com/)
-- [Changelog](https://github.com/go-gitea/gitea/blob/main/CHANGELOG.md)
 - [Blog](https://blog.gitea.com/)
-- [Security](https://docs.gitea.com/administration/security)
 - [Compliance](https://about.gitea.com/products/cloud)
-- [Terms of service](https://about.gitea.com/legal/terms-of-service)
-- [Privacy policy](https://about.gitea.com/legal/privacy-policy)
+- [Terms of service](https://about.gitea.com/terms-of-service/)
+- [Privacy policy](https://about.gitea.com/privacy-policy)
 - [GitHub](https://github.com/go-gitea)
 - [Status](https://status.gitea.com/)
 
 ## API Evangelist rating
 
-**Kin Score 65.5** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.3** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 60.6 |
-| Contract governance | 31.8 |
-| Operational transparency | 42.1 |
+| Discoverability | 69.6 |
+| Contract quality | 68.4 |
+| Contract governance | 24.2 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 79.8 |
-| Access clarity | 47.4 |
+| Access clarity | 61.7 |
 
-**Agent readiness 31.0** — agent-ready
+**Agent readiness 36.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -324,8 +330,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -339,6 +345,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
 
